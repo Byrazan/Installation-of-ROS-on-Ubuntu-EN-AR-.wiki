@@ -1,0 +1,1 @@
+Congratulations! You're ready to go with ROS now!
