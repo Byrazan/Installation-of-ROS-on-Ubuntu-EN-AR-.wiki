@@ -8,7 +8,7 @@
 4- For the memory size its only recommends to keep it 1024 MB, personally I like to give it 4096 MB. The Rule here is never go over the half of your host machine's RAM (_so fore example, if you have a computer with 8 gigs you would do a max. of 4 MB for the memory size.. and the **green area is the area you should stay in** when deciding the memory size_).<br><br>
 5- After that, creating the hard disk, choose the second option with is Create a virtual hard disk now.<br><br>
 6- The hard disk file type should be : VDI (VirtualBox Disk Image).<br><br>
-7- Nest, for the storage in physical hard disk : Dynamically allocated. <br><br>
+7- Next, for the storage in physical hard disk : Dynamically allocated. <br><br>
 8- In this step you're going to set up the storage for the machine to 35 GB **(it recommends 10 GB but its a quiet too small because Ubuntu requires at least 25 GB)**. <br><br>
 9- After creating your virtual machine now go to VirtualBox and hit the green arrow to start.<br><br>
 10- A window will appear, click on the small file on the right, then you wanna navigate where you stored your Ubuntu file, and hit open then start.<br><br>
